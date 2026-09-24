@@ -1,0 +1,11 @@
+public class Solution {
+    public bool hasDuplicate(int[] nums) {
+        HashSet<int> hash = new HashSet<int>();
+        foreach(int n in nums)
+        if(!hash.Contains(n))
+            hash.Add(n);
+        else
+            return true;
+        return false;
+    }
+}
